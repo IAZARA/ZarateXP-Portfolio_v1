@@ -37,11 +37,11 @@ const projects = [
         icon: './assets/images/hd-icons/api.svg',
         detailImage: './osintargy.png',
         description: 'Plataforma OSINT para la comunidad hispanohablante',
-        url: 'https://osintargy.online',
+        url: 'https://github.com/IAZARA/OSINTArgy_v01',
         repositoryUrl: 'https://github.com/IAZARA/OSINTArgy_v01',
         technologies: ['React 18', 'Node.js', 'MongoDB', 'Canvas HTML5', 'Vite'],
         category: 'OSINT Platform',
-        status: 'Activo',
+        status: 'Archivado',
         details: 'Plataforma open source de inteligencia de fuentes abiertas orientada a investigaciones éticas en Argentina y Latinoamérica. Reúne visualizaciones interactivas, generación de dorks, herramientas de análisis y contenido educativo en español.'
     },
     {
@@ -340,7 +340,7 @@ const projectEvidence = {
         role: { es: 'Producto, experiencia de usuario, frontend, backend y despliegue de la plataforma.', en: 'Product, user experience, frontend, backend and platform deployment.' },
         problem: { es: 'Las herramientas OSINT en español estaban dispersas y resultaban difíciles de abordar para nuevos usuarios.', en: 'Spanish-language OSINT tools were fragmented and difficult for new users to approach.' },
         solution: { es: 'Centralicé utilidades, visualizaciones y contenidos educativos en una plataforma orientada a investigaciones éticas.', en: 'I centralized utilities, visualizations and educational content in a platform focused on ethical investigations.' },
-        evidence: { es: ['Plataforma pública en producción', 'Repositorio open source', 'Visualizaciones, generador de dorks y recursos educativos'], en: ['Public production platform', 'Open-source repository', 'Visualizations, dork generator and educational resources'] }
+        evidence: { es: ['Sitio público dado de baja; el código sigue disponible', 'Repositorio open source', 'Visualizaciones, generador de dorks y recursos educativos'], en: ['Public site retired; the code remains available', 'Open-source repository', 'Visualizations, dork generator and educational resources'] }
     },
     'wjpc-capituloargentino': {
         role: { es: 'Implementación full stack, panel administrativo, seguridad y despliegue cloud.', en: 'Full-stack implementation, admin panel, security and cloud deployment.' },

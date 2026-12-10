@@ -8,6 +8,7 @@ export const CORE_TRANSLATIONS = Object.freeze({
     "Restaurar ventanas": "Restore windows",
     "Para comenzar, haz clic en Ivan Agustin Zarate para iniciar sesión": "To begin, click Ivan Agustin Zarate to log in",
     "Para comenzar, haz clic en": "To begin, click",
+    "Toca tu usuario para comenzar": "Tap the user icon to begin",
     "para iniciar sesión": "to log in",
     "Ivan Agustin Zarate, AI Solution Architect en ACSYS | Software, Data & AI Solutions. Iniciar sesión": "Ivan Agustin Zarate, AI Solution Architect at ACSYS | Software, Data & AI Solutions. Log in",
     "Reiniciar ZarateXP": "Restart ZarateXP",
