@@ -102,6 +102,14 @@ organization.
 - JobSignal: https://github.com/IAZARA/Radar_Empleo
 - Workflow Black Box: https://github.com/IAZARA/workflow-black-box
 
+The Teatro Colón 3D icon and banner are crops of renders from Ivan's own Blender study
+(private repository `IAZARA/Teatro-Colon-3D`): an exterior presentation view, the main hall
+and the main facade. The model was built from public references documented in that
+repository's `FUENTES.md`. The octagonal skylight glass in the Hall uses "Teatro Colón 04
+vitrales.jpg" by Sergio Moises Panei Pitrau, CC BY 4.0
+(https://commons.wikimedia.org/wiki/File:Teatro_Col%C3%B3n_04_vitrales.jpg). Renders that
+contain the painted dome or the Harlequin mantle are not used here.
+
 ## Universidad de la Ciudad de Buenos Aires identity
 
 `assets/images/udelaciudad-logo.webp` is the official secondary logo of the Universidad de
