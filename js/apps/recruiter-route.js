@@ -138,6 +138,7 @@ export default function createMethods({ initGitHubActivitySummary }) {
                         <section class="xp-fde-section xp-fde-credentials">
                             <div>
                                 <h3>Formación</h3>
+                                <p class="xp-fde-education-current"><img src="./assets/images/udelaciudad-logo.webp" alt="Logo de la Universidad de la Ciudad de Buenos Aires" width="120" height="61" loading="lazy" decoding="async"><span><em class="education-status">Carrera en curso</em><br><strong>Licenciatura en Ciencia de Datos</strong><br>Universidad de la Ciudad de Buenos Aires. Ingreso en diciembre de 2026, cursada desde marzo de 2027.</span></p>
                                 <p><strong>Analista de Sistemas</strong><br>Instituto Superior ORT Argentina, 2024-2026. Título obtenido.</p>
                                 <p><strong>Licenciatura en Seguridad</strong><br>Orientación en Investigación Criminal, 2020-2025.</p>
                                 <p><strong>Claude Academy / Anthropic</strong><br>Claude Code 101 y AI Capabilities and Limitations, 2026.</p>

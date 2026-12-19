@@ -99,6 +99,7 @@ export default function createMethods({ debugLog }) {
                                 <article class="about-section about-section-education">
                                     <div class="about-text">
                                         <h3>Formación e idiomas</h3>
+                                        <p class="about-education-current"><img src="./assets/images/udelaciudad-logo.webp" alt="Logo de la Universidad de la Ciudad de Buenos Aires" width="120" height="61" loading="lazy" decoding="async"><span><strong>Licenciatura en Ciencia de Datos</strong> <em class="education-status">Carrera en curso</em><br>Universidad de la Ciudad de Buenos Aires. Ingresé en diciembre de 2026 y curso desde marzo de 2027.</span></p>
                                         <p><strong>Analista de Sistemas, ORT Argentina</strong> (título obtenido). Licenciatura en Seguridad con orientación en Investigación Criminal. Credenciales de Google y SAP Learning en IA, datos y soluciones empresariales, formación aplicada en ArcGIS y capacitación especializada de ASIS International y UNODC. Español nativo e inglés intermedio, con comprensión técnica y experiencia en reuniones con proveedores.</p>
                                     </div>
                                 </article>

@@ -187,6 +187,11 @@ export const APP_TRANSLATIONS = Object.freeze({
     "Java, Spring Boot, React, JavaScript, TypeScript, Maven, APIs, Git, Oracle y SQL": "Java, Spring Boot, React, JavaScript, TypeScript, Maven, APIs, Git, Oracle and SQL",
     ". CUFRE, SIFEBU, CRIACO y OSINTArgy muestran experiencia en plataformas CRUD, información federal, GIS, investigación digital y capacitación.": ". CUFRE, SIFEBU, CRIACO and OSINTArgy demonstrate experience with CRUD platforms, federal information, GIS, digital research and training.",
     "Formación e idiomas": "Education and languages",
+    "Licenciatura en Ciencia de Datos": "Bachelor's Degree in Data Science",
+    "Carrera en curso": "Degree in progress",
+    "Universidad de la Ciudad de Buenos Aires. Ingresé en diciembre de 2026 y curso desde marzo de 2027.": "Universidad de la Ciudad de Buenos Aires. Admitted in December 2026, classes start in March 2027.",
+    "Universidad de la Ciudad de Buenos Aires. Ingreso en diciembre de 2026, cursada desde marzo de 2027.": "Universidad de la Ciudad de Buenos Aires. Admitted in December 2026, classes start in March 2027.",
+    "Logo de la Universidad de la Ciudad de Buenos Aires": "Universidad de la Ciudad de Buenos Aires logo",
     "Analista de Sistemas, ORT Argentina": "Systems Analyst, ORT Argentina",
     " (título obtenido). Licenciatura en Seguridad con orientación en Investigación Criminal. Credenciales de Google y SAP Learning en IA, datos y soluciones empresariales, formación aplicada en ArcGIS y capacitación especializada de ASIS International y UNODC. Español nativo e inglés intermedio, con comprensión técnica y experiencia en reuniones con proveedores.": " (degree completed). Bachelor's Degree in Security with a focus on Criminal Investigation. Credentials from Google and SAP Learning in AI, data and enterprise solutions, applied ArcGIS training, and specialized education from ASIS International and UNODC. Native Spanish and intermediate English, with technical comprehension and experience in vendor meetings.",
 
