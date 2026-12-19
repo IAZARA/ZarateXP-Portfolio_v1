@@ -245,19 +245,18 @@ def english_story(p, h, b, st) -> list:
             "tools, digital investigation, data handling, and privacy best practices for small businesses."
         ),
         h("EDUCATION"),
+        p("<b>Bachelor's Degree in Data Science</b> | Universidad de la Ciudad de Buenos Aires | 2027 - Present | In progress."),
         p(
             "<b>Systems Analyst</b> | ORT Argentina Higher Institute | 2024 - 2026 | Degree awarded."
         ),
         p(
             "<b>Bachelor's Degree in Security, focus on Criminal Investigation</b> | University Institute of the "
-            "Argentine Federal Police | 2020 - 2025 | Investigation and information analysis."
+            "Argentine Federal Police | 2020 - 2025"
         ),
         p(
             "<b>Google AI and Google Data Analytics Professional Certificates</b> | Google / Coursera | "
-            "2024 - 2026 | SQL, Tableau, R, and applied AI."
-        ),
-        p(
-            "<b>Anthropic Academy</b> | 2026 | Claude Code 101 and AI Capabilities and Limitations."
+            "2024 - 2026 | SQL, Tableau, R, and applied AI. <b>Anthropic Academy</b> | 2026 | "
+            "Claude Code 101 and AI Capabilities and Limitations."
         ),
         h("CORE SKILLS"),
         p(
@@ -409,6 +408,7 @@ def spanish_story(p, h, b, st) -> list:
             "investigación digital, tratamiento de datos y privacidad para pequeñas empresas."
         ),
         h("FORMACIÓN"),
+        p("<b>Licenciatura en Ciencia de Datos</b> | Universidad de la Ciudad de Buenos Aires | 2027 - Actualidad | En curso."),
         p("<b>Analista de Sistemas</b> | Instituto Superior ORT Argentina | 2024 - 2026 | Título obtenido."),
         p(
             "<b>Licenciatura en Seguridad, orientación en Investigación Criminal</b> | Instituto Universitario "
@@ -416,9 +416,9 @@ def spanish_story(p, h, b, st) -> list:
         ),
         p(
             "<b>Google AI y Google Data Analytics Professional Certificates</b> | Google / Coursera | "
-            "2024 - 2026 | SQL, Tableau, R e IA aplicada."
+            "2024 - 2026 | SQL, Tableau, R e IA aplicada. <b>Anthropic Academy</b> | 2026 | "
+            "Claude Code 101 y AI Capabilities and Limitations."
         ),
-        p("<b>Anthropic Academy</b> | 2026 | Claude Code 101 y AI Capabilities and Limitations."),
         h("COMPETENCIAS CLAVE"),
         p(
             "<b>Intereses en seguridad de IA:</b> evaluación de agentes, fidelidad a la evidencia, supervisión "
