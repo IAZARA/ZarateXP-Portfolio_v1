@@ -101,6 +101,7 @@ organization.
 - CyberShield: https://github.com/IAZARA/Juego_Ciberseguridad
 - JobSignal: https://github.com/IAZARA/Radar_Empleo
 - Workflow Black Box: https://github.com/IAZARA/workflow-black-box
+- Tutor-voz icon and screenshot: taken from the owner's own prototype running its built-in demo with a sample text (private repository `IAZARA/Tutor-voz`).
 
 The Teatro Colón 3D icon and banner are crops of renders from Ivan's own Blender study
 (private repository `IAZARA/Teatro-Colon-3D`): an exterior presentation view, the main hall
