@@ -306,6 +306,21 @@ const projects = [
         details: 'Aplicación empresarial para gestión de expedientes y casos con backend Spring Boot, frontend React, Oracle, autenticación JWT, roles, 2FA, auditoría, dashboards, APIs de integración, contenedores Docker y configuraciones por ambiente.'
     },
     {
+        id: 'secretaria-virtual',
+        name: 'Secretaría Virtual por WhatsApp',
+        type: 'project',
+        icon: './assets/images/project-icons/secretaria-virtual-icon.webp',
+        detailImage: './assets/images/project-icons/secretaria-virtual-icon.webp',
+        showcaseImage: './assets/images/project-icons/secretaria-virtual-banner.webp',
+        showcaseAlt: 'Ilustración del flujo de la Secretaría Virtual: WhatsApp, bot con menú, atención humana y métricas',
+        description: 'Bot de WhatsApp con panel de gestión para atender las consultas de una organización civil',
+        url: '#',
+        technologies: ['Node.js', 'Express', 'whatsapp-web.js', 'PostgreSQL', 'Docker', 'OpenAI API'],
+        category: 'IA aplicada / Atención por WhatsApp',
+        status: 'En producción',
+        details: 'Atiende por WhatsApp las consultas frecuentes de una organización civil con un menú configurable, palabras clave y envío de documentos. Cuando una consulta necesita a una persona, deriva el chat a un gestor, que responde desde un panel web con sugerencias de respuesta generadas con IA. El panel suma métricas, temas frecuentes, usuarios con roles y un editor del menú con borrador, validación y publicación.'
+    },
+    {
         id: 'n8n-workflows-atencion',
         name: 'Workflows n8n - Atención al Cliente',
         type: 'project',
@@ -456,6 +471,12 @@ const projectEvidence = {
         solution: { es: 'Implementé una arquitectura Java y React con Oracle, JWT, roles, 2FA, auditoría y contenedores.', en: 'I implemented a Java and React architecture with Oracle, JWT, roles, 2FA, auditing and containers.' },
         evidence: { es: ['Arquitectura Java 17 y Spring Boot 3', 'Seguridad por roles, 2FA y auditoría', 'APIs, dashboards y Docker'], en: ['Java 17 and Spring Boot 3 architecture', 'Role-based security, 2FA and auditing', 'APIs, dashboards and Docker'] }
     },
+    'secretaria-virtual': {
+        role: { es: 'Relevamiento con la organización, diseño del flujo, desarrollo, despliegue y operación.', en: 'Discovery with the organization, flow design, development, deployment and operations.' },
+        problem: { es: 'Las consultas por WhatsApp se repetían y dependían de que alguien respondiera cada una a mano.', en: 'WhatsApp inquiries were repetitive and depended on someone answering each one by hand.' },
+        solution: { es: 'Desarrollé un bot con menú editable y derivación a personas, y un panel web donde el equipo responde, ve métricas y publica cambios del menú sin tocar código.', en: 'I built a bot with an editable menu and human handoff, plus a web panel where the team replies, reviews metrics and publishes menu changes without touching code.' },
+        evidence: { es: ['En producción con Docker y PostgreSQL', 'Panel web con roles, métricas y editor del menú', 'Sugerencias de respuesta con IA y monitoreo de la conexión de WhatsApp'], en: ['In production with Docker and PostgreSQL', 'Web panel with roles, metrics and menu editor', 'AI reply suggestions and WhatsApp connection monitoring'] }
+    },
     'n8n-workflows-atencion': {
         role: { es: 'Diseño de procesos, integraciones, manejo de errores y observabilidad.', en: 'Process design, integrations, error handling and observability.' },
         problem: { es: 'La atención omnicanal pierde trazabilidad cuando cada canal y registro se opera por separado.', en: 'Omnichannel support loses traceability when each channel and record is operated separately.' },
@@ -498,6 +519,7 @@ const folderProjectIds = {
         'osintargy',
         'radar-empleo',
         'workflow-black-box',
+        'secretaria-virtual',
         'n8n-workflows-atencion'
     ]
 };

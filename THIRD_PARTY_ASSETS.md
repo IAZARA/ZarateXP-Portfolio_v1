@@ -85,6 +85,10 @@ The Auto-Inbox, CyberDetective Academy, CyberShield and Workflow Black Box icons
 original, AI-assisted ZarateXP compositions generated from each project's visual concept.
 They do not embed the source screenshots or wordmarks.
 
+The Secretaría Virtual por WhatsApp icon and flow illustration are original, AI-assisted
+ZarateXP compositions. They contain no screenshots, names or marks of the client
+organization.
+
 - CAP-21 logo: https://www.cap21.com.ar/brand/cap21-logo.png
 - Estudio Luttini identity: https://www.estudioluttini.com/iconoL-l.png
 - Auto-Inbox: https://github.com/IAZARA/Auto-Inbox
