@@ -1039,6 +1039,10 @@ async function exerciseStartMenuAndPaint(page) {
 async function exerciseCertificates(page) {
   const originalViewport = page.viewportSize();
   let appWindow = await openApp(page, 'certificates');
+  // Contacto se abrió justo antes: su foco diferido no debe traerla al frente.
+  await page.waitForTimeout(700);
+  const activeAfterOpen = await page.evaluate(() => window.zarateXP.appManager.windowManager.activeWindow);
+  ensure(activeAfterOpen === 'certificates', `Otra ventana le robó el foco a Certificados (${activeAfterOpen})`);
   const root = appWindow.locator('[data-certificates-root]');
   await root.locator('[data-certificate-preview]').waitFor({ state: 'visible' });
   await page.waitForFunction(() => {

@@ -856,8 +856,14 @@ export class AppManager {
 
             // Enfocar el primer campo editable
             const firstInput = form.querySelector('#contact-email');
+            // Solo si Contacto sigue al frente: si mientras tanto se abrió otra
+            // ventana, enfocar el campo la traería adelante y le robaría el foco.
             if (firstInput) {
-                setTimeout(() => firstInput.focus(), 200);
+                setTimeout(() => {
+                    if (contactWindow.isConnected && this.windowManager?.activeWindow === 'contact') {
+                        firstInput.focus();
+                    }
+                }, 200);
             }
 
             debugLog('Contact form configured successfully');
