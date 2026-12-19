@@ -321,6 +321,21 @@ const projects = [
         details: 'Atiende por WhatsApp las consultas frecuentes de una organización civil con un menú configurable, palabras clave y envío de documentos. Cuando una consulta necesita a una persona, deriva el chat a un gestor, que responde desde un panel web con sugerencias de respuesta generadas con IA. El panel suma métricas, temas frecuentes, usuarios con roles y un editor del menú con borrador, validación y publicación.'
     },
     {
+        id: 'teatro-colon-3d',
+        name: 'Teatro Colón 3D',
+        type: 'project',
+        icon: './assets/images/project-icons/teatro-colon-3d-icon.webp',
+        detailImage: './assets/images/project-icons/teatro-colon-3d-icon.webp',
+        showcaseImage: './assets/images/project-icons/teatro-colon-3d-banner.webp',
+        showcaseAlt: 'Renders del modelo 3D del Teatro Colón: vista exterior, sala principal y fachada principal',
+        description: 'Modelo 3D del Teatro Colón en Blender: fachadas, cubierta e interiores',
+        url: '#',
+        technologies: ['Blender 4.5', 'Python (bpy)', 'Cycles', 'Materiales PBR', 'Modelado procedural'],
+        category: 'Modelado 3D / Patrimonio',
+        status: 'Estudio personal',
+        details: 'Estudio visual en 3D del Teatro Colón de Buenos Aires: los cuatro frentes, la cubierta y cuatro interiores (la Sala Principal con palcos, araña y foso, el Salón Dorado, el Hall con su escalera y la Galería de Bustos). El modelo se genera con scripts de Python sobre Blender y se contrasta con planos oficiales y fotografías con licencia abierta. Las partes interpretadas quedan identificadas por colores, y cada revisión guarda comparaciones antes/después con las mismas cámaras.'
+    },
+    {
         id: 'n8n-workflows-atencion',
         name: 'Workflows n8n - Atención al Cliente',
         type: 'project',
@@ -476,6 +491,12 @@ const projectEvidence = {
         problem: { es: 'Las consultas por WhatsApp se repetían y dependían de que alguien respondiera cada una a mano.', en: 'WhatsApp inquiries were repetitive and depended on someone answering each one by hand.' },
         solution: { es: 'Desarrollé un bot con menú editable y derivación a personas, y un panel web donde el equipo responde, ve métricas y publica cambios del menú sin tocar código.', en: 'I built a bot with an editable menu and human handoff, plus a web panel where the team replies, reviews metrics and publishes menu changes without touching code.' },
         evidence: { es: ['En producción con Docker y PostgreSQL', 'Panel web con roles, métricas y editor del menú', 'Sugerencias de respuesta con IA y monitoreo de la conexión de WhatsApp'], en: ['In production with Docker and PostgreSQL', 'Web panel with roles, metrics and menu editor', 'AI reply suggestions and WhatsApp connection monitoring'] }
+    },
+    'teatro-colon-3d': {
+        role: { es: 'Investigación de fuentes, modelado por scripts, materiales, iluminación y renders.', en: 'Source research, script-based modeling, materials, lighting and rendering.' },
+        problem: { es: 'Reconstruir un edificio patrimonial complejo sin planos completos ni medidas de cada ornamento.', en: 'Rebuilding a complex heritage building without complete drawings or measurements for every ornament.' },
+        solution: { es: 'Armé el modelo con 64 scripts de Python sobre Blender, contrasté cada parte con planos oficiales y fotos con licencia abierta, y marqué por colores lo que es interpretado.', en: 'I built the model with 64 Python scripts on Blender, checked each part against official drawings and openly licensed photos, and color-coded what is interpreted.' },
+        evidence: { es: ['Archivos .blend editables, renders con Cycles y recorridos de cámara', 'Fuentes y licencias documentadas para cada parte del modelo', 'Comparaciones antes/después y controles reproducibles en cada revisión'], en: ['Editable .blend files, Cycles renders and camera walkthroughs', 'Sources and licenses documented for every part of the model', 'Before/after comparisons and reproducible checks for each revision'] }
     },
     'n8n-workflows-atencion': {
         role: { es: 'Diseño de procesos, integraciones, manejo de errores y observabilidad.', en: 'Process design, integrations, error handling and observability.' },
