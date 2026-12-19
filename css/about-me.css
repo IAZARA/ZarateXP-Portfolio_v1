@@ -220,6 +220,45 @@
     background: linear-gradient(135deg, #edf4ff, #ffffff 62%);
 }
 
+/* Carrera en curso: logo oficial de la universidad + estado. */
+.about-education-current {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 10px 12px;
+    border: 1px solid #e3c4dc;
+    border-radius: 6px;
+    background: #fff;
+}
+
+.about-education-current img,
+.xp-fde-education-current img {
+    flex: none;
+    width: 120px;
+    height: auto;
+}
+
+.about-text .education-status,
+.education-status {
+    display: inline-block;
+    margin-left: 6px;
+    padding: 1px 7px;
+    border-radius: 10px;
+    background: #b33d8f;
+    color: #fff;
+    font-size: 0.8em;
+    font-style: normal;
+    font-weight: 700;
+    vertical-align: 1px;
+}
+
+@media (max-width: 480px) {
+    .about-education-current {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
 .about-me-container::before {
     content: "";
     position: absolute;

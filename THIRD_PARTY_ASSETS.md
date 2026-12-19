@@ -97,3 +97,11 @@ They do not embed the source screenshots or wordmarks.
 - CyberShield: https://github.com/IAZARA/Juego_Ciberseguridad
 - JobSignal: https://github.com/IAZARA/Radar_Empleo
 - Workflow Black Box: https://github.com/IAZARA/workflow-black-box
+
+## Universidad de la Ciudad de Buenos Aires identity
+
+`assets/images/udelaciudad-logo.webp` is the official secondary logo of the Universidad de
+la Ciudad de Buenos Aires, downloaded from
+https://www.udelaciudad.edu.ar/wp-content/uploads/2025/01/Logos-3-png_Logo-secundario-1.png,
+cropped and resized. It is used only to identify the university where Ivan is studying the
+Licenciatura en Ciencia de Datos. The logo remains the property of the university.

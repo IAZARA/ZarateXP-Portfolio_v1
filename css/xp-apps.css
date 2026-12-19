@@ -1347,6 +1347,30 @@
     margin-top: 10px;
 }
 
+.xp-fde-education-current {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.xp-fde-education-current img {
+    flex: none;
+    width: 88px;
+    height: auto;
+}
+
+.xp-fde-education-current .education-status {
+    display: inline-block;
+    margin: 0 0 2px;
+    padding: 1px 7px;
+    border-radius: 10px;
+    background: #b33d8f;
+    color: #fff;
+    font-size: 0.8em;
+    font-style: normal;
+    font-weight: 700;
+}
+
 .xp-fde-credential-link {
     min-height: 28px;
     margin-top: 12px;
