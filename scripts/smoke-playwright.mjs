@@ -750,7 +750,7 @@ async function exerciseProjectExplorer(page) {
   const originalViewport = page.viewportSize();
   const appWindow = await openApp(page, 'projects');
   await appWindow.locator('#explorer-content .project-item').first().waitFor({ state: 'visible' });
-  ensure(await appWindow.locator('#explorer-content .project-item').count() === 24, 'El Explorador no abrió con los 24 proyectos');
+  ensure(await appWindow.locator('#explorer-content .project-item').count() === 25, 'El Explorador no abrió con los 25 proyectos');
 
   const locationSelect = appWindow.locator('#project-location');
   const addressBeforeHover = await locationSelect.evaluate((select) => {
@@ -776,10 +776,10 @@ async function exerciseProjectExplorer(page) {
 
   await appWindow.locator('[data-view-trigger]').click();
   await appWindow.locator('[data-view-choice="list"]').click();
-  ensure(await appWindow.locator('#explorer-content .list-row').count() === 24, 'La vista Lista no mostró los 24 proyectos');
+  ensure(await appWindow.locator('#explorer-content .list-row').count() === 25, 'La vista Lista no mostró los 25 proyectos');
   await appWindow.locator('[data-view-trigger]').click();
   await appWindow.locator('[data-view-choice="details"]').click();
-  ensure(await appWindow.locator('#explorer-content .details-row').count() === 24, 'La vista Detalles no mostró los 24 proyectos');
+  ensure(await appWindow.locator('#explorer-content .details-row').count() === 25, 'La vista Detalles no mostró los 25 proyectos');
   ensure(await page.evaluate(() => localStorage.getItem('zarateXP.projects.viewMode')) === 'details', 'El Explorador no guardó la vista elegida');
   await appWindow.locator('[data-view-trigger]').click();
   await appWindow.locator('[data-view-choice="icons"]').click();

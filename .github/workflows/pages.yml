@@ -38,3 +38,46 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+
+  # Aviso: si la publicación falla, se abre (o se actualiza) un issue asignado
+  # al dueño, que recibe la notificación de GitHub. Se cierra solo cuando una
+  # publicación posterior sale bien.
+  avisar-falla:
+    needs: [build, deploy]
+    if: failure()
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+    steps:
+      - name: Abrir o actualizar el aviso
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          title="Falló Publicar sitio"
+          body="La corrida $RUN_URL falló (evento: $EVENT, commit ${GITHUB_SHA::7}). El sitio sigue mostrando la última versión publicada."
+          existing=$(gh issue list --state open --search "\"$title\" in:title" --json number --jq '.[0].number // empty')
+          if [ -n "$existing" ]; then
+            gh issue comment "$existing" --body "$body"
+          else
+            gh issue create --title "$title" --body "$body" --assignee "$GITHUB_REPOSITORY_OWNER"
+          fi
+
+  cerrar-aviso:
+    needs: deploy
+    if: success()
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+    steps:
+      - name: Cerrar avisos abiertos
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          for n in $(gh issue list --state open --search '"Falló Publicar sitio" in:title' --json number --jq '.[].number'); do
+            gh issue close "$n" --comment "Publicado de nuevo sin errores en $RUN_URL."
+          done

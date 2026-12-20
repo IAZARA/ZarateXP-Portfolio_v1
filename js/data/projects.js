@@ -336,6 +336,21 @@ const projects = [
         details: 'Estudio visual en 3D del Teatro Colón de Buenos Aires: los cuatro frentes, la cubierta y cuatro interiores (la Sala Principal con palcos, araña y foso, el Salón Dorado, el Hall con su escalera y la Galería de Bustos). El modelo se genera con scripts de Python sobre Blender y se contrasta con planos oficiales y fotografías con licencia abierta. Las partes interpretadas quedan identificadas por colores, y cada revisión guarda comparaciones antes/después con las mismas cámaras.'
     },
     {
+        id: 'tutor-voz',
+        name: 'Tutor-voz',
+        type: 'project',
+        icon: './assets/images/project-icons/tutor-voz-icon.webp',
+        detailImage: './assets/images/project-icons/tutor-voz-icon.webp',
+        showcaseImage: './assets/images/project-icons/tutor-voz-banner.webp',
+        showcaseAlt: 'Captura de Tutor-voz: revisión docente de dos diferencias propuestas en una lectura de ejemplo',
+        description: 'Prototipo para revisar lecturas en voz alta con la decisión final en manos del docente',
+        url: '#',
+        technologies: ['Node.js', 'JavaScript', 'OpenAI API', 'Playwright', 'node:test'],
+        category: 'IA aplicada / Educación',
+        status: 'Prototipo',
+        details: 'Espacio para que un docente revise una lectura en voz alta en español de Argentina. Compara la transcripción con el texto original y propone posibles omisiones, sustituciones y adiciones; el docente confirma, descarta o deja indeterminada cada una escuchando el audio. Funciona en modo local sin claves, y la transcripción con OpenAI es opcional y requiere autorización explícita. No califica ni diagnostica: el registro final documenta decisiones humanas.'
+    },
+    {
         id: 'n8n-workflows-atencion',
         name: 'Workflows n8n - Atención al Cliente',
         type: 'project',
@@ -498,6 +513,12 @@ const projectEvidence = {
         solution: { es: 'Armé el modelo con 64 scripts de Python sobre Blender, contrasté cada parte con planos oficiales y fotos con licencia abierta, y marqué por colores lo que es interpretado.', en: 'I built the model with 64 Python scripts on Blender, checked each part against official drawings and openly licensed photos, and color-coded what is interpreted.' },
         evidence: { es: ['Archivos .blend editables, renders con Cycles y recorridos de cámara', 'Fuentes y licencias documentadas para cada parte del modelo', 'Comparaciones antes/después y controles reproducibles en cada revisión'], en: ['Editable .blend files, Cycles renders and camera walkthroughs', 'Sources and licenses documented for every part of the model', 'Before/after comparisons and reproducible checks for each revision'] }
     },
+    'tutor-voz': {
+        role: { es: 'Diseño del producto, criterios de privacidad, desarrollo y pruebas.', en: 'Product design, privacy criteria, development and testing.' },
+        problem: { es: 'Una transcripción automática puede equivocarse, y usarla para evaluar una lectura sin escucharla lleva a conclusiones erróneas.', en: 'Automatic transcription can be wrong, and using it to assess a reading without listening leads to wrong conclusions.' },
+        solution: { es: 'Construí un flujo donde la herramienta solo propone diferencias y el docente decide cada una contra el audio, sin perfiles de estudiantes ni datos guardados.', en: 'I built a flow where the tool only proposes differences and the teacher decides each one against the audio, with no student profiles or stored data.' },
+        evidence: { es: ['Captura real de la demo con un texto de ejemplo', 'Alineación determinista y abstención ante audio dudoso', 'Tests con node:test y pruebas de navegador con Playwright en CI'], en: ['Real screenshot of the demo with a sample text', 'Deterministic alignment and abstention on unclear audio', 'node:test suite and Playwright browser tests in CI'] }
+    },
     'n8n-workflows-atencion': {
         role: { es: 'Diseño de procesos, integraciones, manejo de errores y observabilidad.', en: 'Process design, integrations, error handling and observability.' },
         problem: { es: 'La atención omnicanal pierde trazabilidad cuando cada canal y registro se opera por separado.', en: 'Omnichannel support loses traceability when each channel and record is operated separately.' },
@@ -541,6 +562,7 @@ const folderProjectIds = {
         'radar-empleo',
         'workflow-black-box',
         'secretaria-virtual',
+        'tutor-voz',
         'n8n-workflows-atencion'
     ]
 };
